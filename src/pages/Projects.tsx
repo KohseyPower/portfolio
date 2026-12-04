@@ -14,7 +14,7 @@ const projects = [
     name: "Excel Validator",
     description:
       "Excellent is a django application that allow users to verify complex patterns in their Excel files.",
-    appHref: "/app/excellent/",
+    appHref: "https://excellent.kohsey.ovh",
     githubHref: "https://github.com/4mouskitos/excel-validator",
     githubLabel: "Excellent validator GitHub repository",
     isPrivate: true,
