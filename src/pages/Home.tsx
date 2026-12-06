@@ -87,7 +87,7 @@ const skills = [
     name: "PowerShell",
     logos: [powershell],
     description:
-      "I use it professionally every day, including on Linux, to automate tasks and repetitive workflows.",
+      "I use it professionally every day on Windows to automate tasks and repetitive workflows.",
   },
   {
     name: "Visual Studio Code",
@@ -99,7 +99,7 @@ const skills = [
     name: "Claude Code",
     logos: [claude],
     description:
-      "Comfortable with the Claude CLI and desktop app, including advanced workflows with git worktrees. I have also built an MCP server for it to communicate with.",
+      "Comfortable with the Claude CLI and desktop app, including advanced workflows with git worktrees. I have also built a basic weather API MCP server to understand how the protocol works.",
   },
 ] as const;
 
