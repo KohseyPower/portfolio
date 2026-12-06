@@ -2,6 +2,12 @@ import * as Styled from "./Tools.styled.ts";
 
 const tools = [
   {
+    name: "IT-Tools",
+    href: "https://it-tools.kohsey.ovh",
+    description:
+      "Handy online tools for developers: JSON, Base64, JWT, hashes, UUIDs and more.",
+  },
+  {
     name: "BentoPDF",
     href: "https://bentopdf.kohsey.ovh",
     description: "A tool for PDF conversion.",
