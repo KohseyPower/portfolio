@@ -11,6 +11,11 @@ const tools = [
     href: "https://vert.kohsey.ovh",
     description: "A file conversion tool.",
   },
+  {
+    name: "Planka",
+    href: "https://planka.kohsey.ovh",
+    description: "A Kanban board for project management.",
+  },
 ] as const;
 
 export default function Tools() {
