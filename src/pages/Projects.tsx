@@ -48,6 +48,15 @@ const projects = [
     githubLabel: "Memory Pairs GitHub repository",
     isPrivate: false,
   },
+  {
+    name: "Maze",
+    description:
+      "A playable maze randomly generated in JavaScript, a side project I built outside of school to put graph theory and the depth-first search algorithm into practice.",
+    appHref: "https://kohseypower.github.io/Maze/",
+    githubHref: "https://github.com/KohseyPower/Maze",
+    githubLabel: "Maze GitHub repository",
+    isPrivate: false,
+  },
 ] as const;
 
 export default function Projects() {
