@@ -43,7 +43,7 @@ export const ProjectLink = styled.a`
   flex-direction: column;
   gap: 18px;
   height: 100%;
-  min-height: 260px;
+  min-height: 200px;
   padding: 18px;
   border-radius: 18px;
   text-decoration: none;
@@ -111,7 +111,7 @@ export const ProjectTop = styled.div`
   align-items: flex-start;
   justify-content: space-between;
   gap: 14px;
-  min-height: 82px;
+  min-height: 56px;
 `;
 
 export const ProjectCard = styled.li`
@@ -216,7 +216,7 @@ export const ProjectLabel = styled.span`
 
 export const ProjectDescription = styled.p`
   margin: 0;
-  font-size: clamp(1.25rem, 1.8vw, 1.55rem);
-  line-height: 1.35;
+  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  line-height: 1.5;
   color: color-mix(in oklab, var(--text) 82%, #6ee7c8 18%);
 `;
