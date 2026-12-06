@@ -63,6 +63,16 @@ const projects = [
     githubLabel: "Maze GitHub repository",
     isPrivate: false,
   },
+  {
+    name: "Basic Excel in Java",
+    accent: ["rgba(129, 140, 248, 0.42)", "rgba(79, 70, 229, 0.18)"],
+    description:
+      "A spreadsheet application in Java, built as a team project in my second year. It is where I learned object-oriented programming.",
+    appHref: "https://github.com/KohseyPower/Basic-Excel-In-Java",
+    githubHref: "https://github.com/KohseyPower/Basic-Excel-In-Java",
+    githubLabel: "Basic Excel in Java GitHub repository",
+    isPrivate: false,
+  },
 ] as const;
 
 export default function Projects() {
