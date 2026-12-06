@@ -45,7 +45,27 @@ const tools = [
 export default function Tools() {
   return (
     <Styled.Section>
-      <Styled.Title>Tools</Styled.Title>
+      <Styled.Header>
+        <Styled.Title>Tools</Styled.Title>
+        <Styled.StatusLink
+          href="https://homepage.kohsey.ovh"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z" />
+          </svg>
+          Homelab status
+          <span aria-hidden="true">↗</span>
+        </Styled.StatusLink>
+      </Styled.Header>
       <Styled.Description>
         A selection of useful tools I use and I self host.
       </Styled.Description>
