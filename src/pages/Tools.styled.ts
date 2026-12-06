@@ -17,6 +17,55 @@ export const Section = styled.section`
   text-align: left;
 `;
 
+export const Header = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+`;
+
+export const StatusLink = styled.a`
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.34),
+    rgba(255, 255, 255, 0.12)
+  );
+  color: #045d87;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    color 0.2s ease;
+
+  &:hover {
+    color: #0a7fb5;
+    transform: translateY(-1px);
+    box-shadow: 0 16px 24px -22px rgba(15, 23, 42, 0.9);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    color: #86d8ff;
+    border-color: rgba(255, 255, 255, 0.14);
+    background: linear-gradient(
+      120deg,
+      rgba(255, 255, 255, 0.09),
+      rgba(255, 255, 255, 0.04)
+    );
+
+    &:hover {
+      color: #b2e9ff;
+    }
+  }
+`;
+
 export const Title = styled.h1`
   margin: 0;
   font-size: clamp(2rem, 3.6vw, 2.7rem);
