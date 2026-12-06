@@ -3,27 +3,32 @@ import * as Styled from "./Tools.styled.ts";
 const tools = [
   {
     name: "IT-Tools",
+    accent: ["rgba(45, 212, 191, 0.42)", "rgba(13, 148, 136, 0.18)"],
     href: "https://it-tools.kohsey.ovh",
     description:
       "Handy online tools for developers: JSON, Base64, JWT, hashes, UUIDs and more.",
   },
   {
     name: "BentoPDF",
+    accent: ["rgba(251, 146, 60, 0.42)", "rgba(234, 88, 12, 0.18)"],
     href: "https://bentopdf.kohsey.ovh",
     description: "A tool for PDF conversion.",
   },
   {
     name: "Vertsh",
+    accent: ["rgba(163, 230, 53, 0.42)", "rgba(22, 163, 74, 0.18)"],
     href: "https://vert.kohsey.ovh",
     description: "A file conversion tool.",
   },
   {
     name: "Planka",
+    accent: ["rgba(56, 189, 248, 0.42)", "rgba(37, 99, 235, 0.18)"],
     href: "https://planka.kohsey.ovh",
     description: "A Kanban board for project management.",
   },
   {
     name: "Excalidraw",
+    accent: ["rgba(167, 139, 250, 0.42)", "rgba(105, 101, 219, 0.18)"],
     href: "https://excalidraw.kohsey.ovh",
     description:
       "A hand-drawn style whiteboard for sketching diagrams and architectures.",
@@ -40,7 +45,12 @@ export default function Tools() {
       <Styled.ToolsGrid>
         {tools.map((tool) => (
           <Styled.ToolCard key={tool.name}>
-            <Styled.ToolLink href={tool.href} target="_blank" rel="noreferrer">
+            <Styled.ToolLink
+              href={tool.href}
+              target="_blank"
+              rel="noreferrer"
+              $accent={tool.accent}
+            >
               <Styled.ToolName>{tool.name}</Styled.ToolName>
               <Styled.ToolText>{tool.description}</Styled.ToolText>
             </Styled.ToolLink>
