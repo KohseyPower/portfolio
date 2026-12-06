@@ -6,6 +6,13 @@ services:
     - "3000:80"
     restart: always
 
+  it-tools:
+    image: corentinth/it-tools:latest
+    container_name: it-tools
+    restart: unless-stopped
+    ports:
+    - "127.0.0.1:8085:80"
+
   beszel:
     image: henrygd/beszel:latest
     container_name: beszel
