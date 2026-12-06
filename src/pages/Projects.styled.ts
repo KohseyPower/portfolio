@@ -37,7 +37,7 @@ export const ProjectsGrid = styled.ul`
   gap: 16px;
 `;
 
-export const ProjectLink = styled.a`
+export const ProjectLink = styled.a<{ $accent: readonly [string, string] }>`
   position: relative;
   display: flex;
   flex-direction: column;
@@ -51,8 +51,8 @@ export const ProjectLink = styled.a`
   border: 1px solid rgba(255, 255, 255, 0.52);
   background: linear-gradient(
     125deg,
-    rgba(255, 255, 255, 0.34),
-    rgba(255, 255, 255, 0.1)
+    ${({ $accent }) => $accent[0]},
+    ${({ $accent }) => $accent[1]}
   );
   transition:
     transform 0.2s ease,
@@ -117,22 +117,6 @@ export const ProjectTop = styled.div`
 export const ProjectCard = styled.li`
   display: flex;
   border-radius: 18px;
-
-  &:nth-child(1) ${ProjectLink} {
-    background: linear-gradient(
-      125deg,
-      rgba(193, 122, 210, 0.42),
-      rgba(135, 10, 212, 0.18)
-    );
-  }
-
-  &:nth-child(2) ${ProjectLink} {
-    background: linear-gradient(
-      125deg,
-      rgba(177, 211, 5, 0.42),
-      rgba(17, 176, 14, 0.18)
-    );
-  }
 `;
 
 export const GithubButton = styled.a`
