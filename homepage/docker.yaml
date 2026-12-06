@@ -1,0 +1,3 @@
+kohsey:
+  host: dockerproxy
+  port: 2375

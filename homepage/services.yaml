@@ -4,16 +4,27 @@
         description: My personal portfolio
         icon: mdi-account-circle
         siteMonitor: https://kohsey.ovh
+        server: kohsey
+        container: portfolio_app
     - Excellent:
         href: https://excellent.kohsey.ovh
         description: Excel files validator (Django)
         icon: mdi-microsoft-excel
         siteMonitor: https://excellent.kohsey.ovh
+        server: kohsey
+        container: django-docker
     - Budget Tracker:
         href: https://anas.kohsey.ovh
         description: Incomes, expenses and trends
         icon: mdi-wallet
         siteMonitor: https://anas.kohsey.ovh
+        server: kohsey
+        container: anas-api
+    - Budget Tracker LLM:
+        description: LLM container used by Budget Tracker
+        icon: mdi-brain
+        server: kohsey
+        container: anas-llm
     - EasyHangul:
         href: https://hangul.kohsey.ovh
         description: Learn the Korean alphabet
@@ -31,31 +42,43 @@
         description: Handy tools for developers
         icon: it-tools.png
         siteMonitor: https://it-tools.kohsey.ovh
+        server: kohsey
+        container: it-tools
     - Excalidraw:
         href: https://excalidraw.kohsey.ovh
         description: Whiteboard for diagrams
         icon: excalidraw.png
         siteMonitor: https://excalidraw.kohsey.ovh
+        server: kohsey
+        container: excalidraw
     - PrivateBin:
         href: https://privatebin.kohsey.ovh
         description: Encrypted pastebin
         icon: privatebin.png
         siteMonitor: https://privatebin.kohsey.ovh
+        server: kohsey
+        container: privatebin
     - Planka:
         href: https://planka.kohsey.ovh
         description: Kanban boards
         icon: planka.png
         siteMonitor: https://planka.kohsey.ovh
+        server: kohsey
+        container: planka
     - BentoPDF:
         href: https://bentopdf.kohsey.ovh
         description: PDF toolkit
         icon: mdi-file-pdf-box
         siteMonitor: https://bentopdf.kohsey.ovh
+        server: kohsey
+        container: bentopdf
     - VERT:
         href: https://vert.kohsey.ovh
         description: File converter
         icon: mdi-swap-horizontal-bold
         siteMonitor: https://vert.kohsey.ovh
+        server: kohsey
+        container: vert
 
 - Media:
     - Jellyfin:
@@ -63,3 +86,5 @@
         description: Media server
         icon: jellyfin.png
         siteMonitor: https://jellyfin.kohsey.ovh
+        server: kohsey
+        container: jellyfin

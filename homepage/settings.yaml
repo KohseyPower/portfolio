@@ -4,6 +4,7 @@ color: slate
 headerStyle: clean
 hideVersion: true
 statusStyle: dot
+showStats: true
 layout:
   Projects:
     style: row
