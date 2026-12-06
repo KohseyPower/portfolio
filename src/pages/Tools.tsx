@@ -22,6 +22,12 @@ const tools = [
     href: "https://planka.kohsey.ovh",
     description: "A Kanban board for project management.",
   },
+  {
+    name: "Excalidraw",
+    href: "https://excalidraw.kohsey.ovh",
+    description:
+      "A hand-drawn style whiteboard for sketching diagrams and architectures.",
+  },
 ] as const;
 
 export default function Tools() {
