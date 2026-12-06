@@ -8,6 +8,7 @@ import react from "../assets/skills/react.svg";
 import django from "../assets/skills/django.svg";
 import sharepoint from "../assets/skills/sharepoint.svg";
 import csharp from "../assets/skills/csharp.svg";
+import java from "../assets/skills/java.svg";
 import git from "../assets/skills/git.svg";
 import docker from "../assets/skills/docker.svg";
 import linux from "../assets/skills/linux.svg";
@@ -57,6 +58,12 @@ const skills = [
     logos: [csharp],
     description:
       "1 year of professional experience at JAULIN, migrating legacy Microsoft Access applications to web business applications, including deployment on IIS.",
+  },
+  {
+    name: "Java",
+    logos: [java],
+    description:
+      "The language I learned object-oriented programming with. I have solid academic knowledge of it, including a spreadsheet app built in my second year.",
   },
   {
     name: "Git",
