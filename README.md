@@ -4,7 +4,7 @@ My personal portfolio, hosted on my VPS: **[kohsey.ovh](https://kohsey.ovh)**
 
 ## Self-hosted services
 
-Every service in `docker-compose.yml` is bound to `127.0.0.1` and exposed through the VPS reverse proxy on its own subdomain.
+The services in `docker-compose.yml` are exposed through the VPS reverse proxy, each on its own subdomain. Except for the portfolio, they are bound to `127.0.0.1`.
 
 | Service | Subdomain | Local port |
 |---|---|---|
