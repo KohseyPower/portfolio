@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 
 .env
+
+# Homepage runtime files
+homepage/logs/

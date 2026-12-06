@@ -85,6 +85,17 @@ services:
     volumes:
     - privatebin_data:/srv/data
 
+  homepage:
+    image: ghcr.io/gethomepage/homepage:latest
+    container_name: homepage
+    restart: unless-stopped
+    ports:
+    - "127.0.0.1:8088:3000"
+    environment:
+      HOMEPAGE_ALLOWED_HOSTS: homepage.kohsey.ovh
+    volumes:
+    - ./homepage:/app/config
+
 volumes:
   beszel_data:
   planka_data:
