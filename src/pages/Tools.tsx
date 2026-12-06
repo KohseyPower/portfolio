@@ -33,6 +33,13 @@ const tools = [
     description:
       "A hand-drawn style whiteboard for sketching diagrams and architectures.",
   },
+  {
+    name: "PrivateBin",
+    href: "https://privatebin.kohsey.ovh",
+    accent: ["rgba(244, 114, 182, 0.42)", "rgba(219, 39, 119, 0.18)"],
+    description:
+      "An encrypted pastebin: pastes are encrypted in the browser, so the server never sees their content.",
+  },
 ] as const;
 
 export default function Tools() {
