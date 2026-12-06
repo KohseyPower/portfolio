@@ -1,4 +1,91 @@
 import * as Styled from "./Home.styled";
+import html5 from "../assets/skills/html5.svg";
+import css3 from "../assets/skills/css3.svg";
+import javascript from "../assets/skills/javascript.svg";
+import typescript from "../assets/skills/typescript.svg";
+import python from "../assets/skills/python.svg";
+import react from "../assets/skills/react.svg";
+import django from "../assets/skills/django.svg";
+import sharepoint from "../assets/skills/sharepoint.svg";
+import git from "../assets/skills/git.svg";
+import docker from "../assets/skills/docker.svg";
+import linux from "../assets/skills/linux.svg";
+import vscode from "../assets/skills/vscode.svg";
+
+const skills = [
+  {
+    name: "HTML",
+    logo: html5,
+    description:
+      "The foundation of everything I build for the web, with a focus on semantic and accessible markup.",
+  },
+  {
+    name: "CSS",
+    logo: css3,
+    description:
+      "Layouts, animations and responsive design. I enjoy crafting clean, polished interfaces like this one.",
+  },
+  {
+    name: "JavaScript",
+    logo: javascript,
+    description:
+      "My entry point into programming for the web, used daily for interactive front-ends.",
+  },
+  {
+    name: "TypeScript",
+    logo: typescript,
+    description:
+      "My default choice for front-end work: typing makes code safer and easier to maintain.",
+  },
+  {
+    name: "Python",
+    logo: python,
+    description:
+      "My go-to language for back-ends, scripting and automating repetitive tasks.",
+  },
+  {
+    name: "React",
+    logo: react,
+    description:
+      "The library I use the most to build interfaces, including this portfolio.",
+  },
+  {
+    name: "Django",
+    logo: django,
+    description:
+      "Used to build complete web applications such as Excellent, my Excel validator.",
+  },
+  {
+    name: "SPFx",
+    logo: sharepoint,
+    description:
+      "SharePoint Framework, which I use at EKILOG to build web parts and extensions for Microsoft 365.",
+  },
+  {
+    name: "Git",
+    logo: git,
+    description:
+      "Branches, rebases, pull requests and CI: part of my everyday workflow.",
+  },
+  {
+    name: "Docker",
+    logo: docker,
+    description:
+      "I containerize my projects to get reproducible environments and simple deployments.",
+  },
+  {
+    name: "Linux",
+    logo: linux,
+    description:
+      "Comfortable in the terminal, I manage my own VPS where my projects are hosted.",
+  },
+  {
+    name: "Visual Studio Code",
+    logo: vscode,
+    description:
+      "My editor of choice, tuned with extensions for every language I work with.",
+  },
+] as const;
 
 export default function Home() {
   return (
@@ -84,10 +171,21 @@ export default function Home() {
         </Styled.ContactLink>
       </Styled.SocialLinks>
       <Styled.Subtitle>Languages and Tools</Styled.Subtitle>
-      <Styled.ToolsText>
-        HTML · CSS · JavaScript · TypeScript · Python · React · Django · SPFx ·
-        Git · Docker · Linux · Visual Studio Code
-      </Styled.ToolsText>
+      <Styled.SkillsGrid>
+        {skills.map((skill) => (
+          <Styled.SkillCard key={skill.name}>
+            <Styled.SkillLogo>
+              <img src={skill.logo} alt="" loading="lazy" />
+            </Styled.SkillLogo>
+            <Styled.SkillBody>
+              <Styled.SkillName>{skill.name}</Styled.SkillName>
+              <Styled.SkillDescription>
+                {skill.description}
+              </Styled.SkillDescription>
+            </Styled.SkillBody>
+          </Styled.SkillCard>
+        ))}
+      </Styled.SkillsGrid>
     </Styled.Section>
   );
 }

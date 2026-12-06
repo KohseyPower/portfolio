@@ -100,9 +100,88 @@ export const SocialLinks = styled.div`
   }
 `;
 
-export const ToolsText = styled.p`
-  margin-top: 12px;
-  line-height: 1.7;
+export const SkillsGrid = styled.ul`
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 14px;
+`;
+
+export const SkillCard = styled.li`
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.52);
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.34),
+    rgba(255, 255, 255, 0.1)
+  );
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 30px -26px rgba(15, 23, 42, 0.85);
+    border-color: rgba(255, 255, 255, 0.76);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    border-color: rgba(255, 255, 255, 0.18);
+    background: linear-gradient(
+      125deg,
+      rgba(255, 255, 255, 0.09),
+      rgba(255, 255, 255, 0.03)
+    );
+
+    &:hover {
+      border-color: rgba(255, 255, 255, 0.36);
+    }
+  }
+`;
+
+export const SkillLogo = styled.div`
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 10px 18px -16px rgba(15, 23, 42, 0.9);
+
+  img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.86);
+  }
+`;
+
+export const SkillBody = styled.div`
+  min-width: 0;
+`;
+
+export const SkillName = styled.h3`
+  margin: 0;
+  font-size: 1.05rem;
   color: var(--text-h);
-  font-weight: 500;
+`;
+
+export const SkillDescription = styled.p`
+  margin: 6px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text);
 `;
