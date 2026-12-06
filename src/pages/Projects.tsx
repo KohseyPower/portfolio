@@ -28,6 +28,15 @@ const projects = [
     githubLabel: "Budget Tracker GitHub repository",
     isPrivate: false,
   },
+  {
+    name: "Connect-4",
+    description:
+      "A terminal Connect 4 game in C, built during my freshman year in 2021, two weeks after learning C and before ChatGPT existed.",
+    appHref: "https://github.com/KohseyPower/Connect-4",
+    githubHref: "https://github.com/KohseyPower/Connect-4",
+    githubLabel: "Connect-4 GitHub repository",
+    isPrivate: false,
+  },
 ] as const;
 
 export default function Projects() {
