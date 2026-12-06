@@ -7,83 +7,99 @@ import python from "../assets/skills/python.svg";
 import react from "../assets/skills/react.svg";
 import django from "../assets/skills/django.svg";
 import sharepoint from "../assets/skills/sharepoint.svg";
+import csharp from "../assets/skills/csharp.svg";
+import java from "../assets/skills/java.svg";
 import git from "../assets/skills/git.svg";
 import docker from "../assets/skills/docker.svg";
 import linux from "../assets/skills/linux.svg";
+import powershell from "../assets/skills/powershell.svg";
 import vscode from "../assets/skills/vscode.svg";
+import claude from "../assets/skills/claude.svg";
 
 const skills = [
   {
-    name: "HTML",
-    logo: html5,
+    name: "HTML & CSS",
+    logos: [html5, css3],
     description:
-      "The foundation of everything I build for the web, with a focus on semantic and accessible markup.",
+      "The foundation of everything I build for the web: semantic markup, responsive layouts and polished interfaces like this one.",
   },
   {
-    name: "CSS",
-    logo: css3,
+    name: "JavaScript & TypeScript",
+    logos: [javascript, typescript],
     description:
-      "Layouts, animations and responsive design. I enjoy crafting clean, polished interfaces like this one.",
-  },
-  {
-    name: "JavaScript",
-    logo: javascript,
-    description:
-      "My entry point into programming for the web, used daily for interactive front-ends.",
-  },
-  {
-    name: "TypeScript",
-    logo: typescript,
-    description:
-      "My default choice for front-end work: typing makes code safer and easier to maintain.",
+      "My main languages for front-end development, but they go much further: back-ends, scripting and tooling.",
   },
   {
     name: "Python",
-    logo: python,
+    logos: [python],
     description:
-      "My go-to language for back-ends, scripting and automating repetitive tasks.",
+      "Used both academically and in my personal projects, for back-ends, scripting and automation.",
   },
   {
     name: "React",
-    logo: react,
+    logos: [react],
     description:
       "The library I use the most to build interfaces, including this portfolio.",
   },
   {
     name: "Django",
-    logo: django,
+    logos: [django],
     description:
       "Used to build complete web applications such as Excellent, my Excel validator.",
   },
   {
     name: "SPFx",
-    logo: sharepoint,
+    logos: [sharepoint],
     description:
-      "SharePoint Framework, which I use at EKILOG to build web parts and extensions for Microsoft 365.",
+      "I have been working with the SharePoint Framework for over 2 years at EKILOG, building web parts and extensions for Microsoft 365.",
+  },
+  {
+    name: "C#",
+    logos: [csharp],
+    description:
+      "1 year of professional experience at JAULIN, migrating legacy Microsoft Access applications to web business applications, including deployment on IIS.",
+  },
+  {
+    name: "Java",
+    logos: [java],
+    description:
+      "The language I learned object-oriented programming with. I have solid academic knowledge of it, including a spreadsheet app built in my second year.",
   },
   {
     name: "Git",
-    logo: git,
+    logos: [git],
     description:
-      "Branches, rebases, pull requests and CI: part of my everyday workflow.",
+      "I know Git inside out, and I contribute to Learn Git Branching, an open source tool that helps beginners understand Git.",
   },
   {
     name: "Docker",
-    logo: docker,
+    logos: [docker],
     description:
       "I containerize my projects to get reproducible environments and simple deployments.",
   },
   {
     name: "Linux",
-    logo: linux,
+    logos: [linux],
     description:
       "Comfortable in the terminal, I manage my own VPS where my projects are hosted.",
   },
   {
+    name: "PowerShell",
+    logos: [powershell],
+    description:
+      "I use it professionally every day on Windows to automate tasks and repetitive workflows.",
+  },
+  {
     name: "Visual Studio Code",
-    logo: vscode,
+    logos: [vscode],
     description:
       "My editor of choice, tuned with extensions for every language I work with.",
+  },
+  {
+    name: "Claude Code",
+    logos: [claude],
+    description:
+      "Comfortable with the Claude CLI and desktop app, including advanced workflows with git worktrees. I have also built a basic weather API MCP server to understand how the protocol works.",
   },
 ] as const;
 
@@ -175,7 +191,9 @@ export default function Home() {
         {skills.map((skill) => (
           <Styled.SkillCard key={skill.name}>
             <Styled.SkillLogo>
-              <img src={skill.logo} alt="" loading="lazy" />
+              {skill.logos.map((logo) => (
+                <img key={logo} src={logo} alt="" loading="lazy" />
+              ))}
             </Styled.SkillLogo>
             <Styled.SkillBody>
               <Styled.SkillName>{skill.name}</Styled.SkillName>
