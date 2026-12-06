@@ -3,6 +3,7 @@ import * as Styled from "./Projects.styled";
 const projects = [
   {
     name: "Sort",
+    accent: ["rgba(193, 122, 210, 0.42)", "rgba(135, 10, 212, 0.18)"],
     description:
       "A sorting visualizer playground to compare algorithm behavior in real time.",
     appHref: "/app/sort/",
@@ -12,6 +13,7 @@ const projects = [
   },
   {
     name: "Excel Validator",
+    accent: ["rgba(177, 211, 5, 0.42)", "rgba(17, 176, 14, 0.18)"],
     description:
       "Excellent is a django application that allow users to verify complex patterns in their Excel files.",
     appHref: "https://excellent.kohsey.ovh",
@@ -21,6 +23,7 @@ const projects = [
   },
   {
     name: "Budget Tracker",
+    accent: ["rgba(56, 189, 248, 0.42)", "rgba(37, 99, 235, 0.18)"],
     description:
       "A budgeting app to track incomes, expenses, and trends with a dashboard.",
     appHref: "/app/anas",
@@ -30,6 +33,7 @@ const projects = [
   },
   {
     name: "Connect-4",
+    accent: ["rgba(248, 113, 113, 0.42)", "rgba(220, 38, 38, 0.18)"],
     description:
       "A terminal Connect 4 game in C, built during my freshman year in 2021, two weeks after learning C, before ChatGPT existed, back in the old days of programming haha.",
     appHref: "https://github.com/KohseyPower/Connect-4",
@@ -39,6 +43,7 @@ const projects = [
   },
   {
     name: "Memory Pairs",
+    accent: ["rgba(244, 114, 182, 0.42)", "rgba(219, 39, 119, 0.18)"],
     description:
       "A memory card-matching game in C with a graphical interface, menus and a timer, built during my freshman year as a tutored project (SAE 1.1), using my university's graphics library.",
     appHref:
@@ -50,6 +55,7 @@ const projects = [
   },
   {
     name: "Maze",
+    accent: ["rgba(251, 191, 36, 0.42)", "rgba(234, 88, 12, 0.18)"],
     description:
       "A playable maze randomly generated in JavaScript, a side project I built outside of school to put graph theory and the depth-first search algorithm into practice.",
     appHref: "https://kohseypower.github.io/Maze/",
@@ -69,7 +75,11 @@ export default function Projects() {
       <Styled.ProjectsGrid>
         {projects.map((project) => (
           <Styled.ProjectCard key={project.name}>
-            <Styled.ProjectLink href={project.appHref} rel="noreferrer">
+            <Styled.ProjectLink
+              href={project.appHref}
+              rel="noreferrer"
+              $accent={project.accent}
+            >
               <Styled.ProjectTop>
                 <Styled.ProjectMainLink href={project.appHref} rel="noreferrer">
                   <Styled.ProjectLabel>{project.name}</Styled.ProjectLabel>
