@@ -27,7 +27,7 @@ const skills = [
     name: "JavaScript & TypeScript",
     logos: [javascript, typescript],
     description:
-      "My main languages for front-end development, but they go much further: back-ends, scripting and tooling.",
+      "Over 2 years of professional experience. My main languages for front-end development, but they go much further: back-ends, scripting and tooling.",
   },
   {
     name: "Python",
@@ -39,7 +39,7 @@ const skills = [
     name: "React",
     logos: [react],
     description:
-      "The library I use the most to build interfaces, including this portfolio.",
+      "Over 2 years of professional experience building interfaces with React, my go-to library, including for this portfolio.",
   },
   {
     name: "Django",
