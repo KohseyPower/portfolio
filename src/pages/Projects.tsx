@@ -37,6 +37,17 @@ const projects = [
     githubLabel: "Connect-4 GitHub repository",
     isPrivate: false,
   },
+  {
+    name: "Memory Pairs",
+    description:
+      "A memory card-matching game in C with a graphical interface, menus and a timer, built during my freshman year as a tutored project (SAE 1.1), using my university's graphics library.",
+    appHref:
+      "https://github.com/KohseyPower/Jeu-de-Paires-avec-bilioth-que-graphique",
+    githubHref:
+      "https://github.com/KohseyPower/Jeu-de-Paires-avec-bilioth-que-graphique",
+    githubLabel: "Memory Pairs GitHub repository",
+    isPrivate: false,
+  },
 ] as const;
 
 export default function Projects() {
