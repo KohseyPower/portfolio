@@ -1,0 +1,65 @@
+- Projects:
+    - Portfolio:
+        href: https://kohsey.ovh
+        description: My personal portfolio
+        icon: mdi-account-circle
+        siteMonitor: https://kohsey.ovh
+    - Excellent:
+        href: https://excellent.kohsey.ovh
+        description: Excel files validator (Django)
+        icon: mdi-microsoft-excel
+        siteMonitor: https://excellent.kohsey.ovh
+    - Budget Tracker:
+        href: https://anas.kohsey.ovh
+        description: Incomes, expenses and trends
+        icon: mdi-wallet
+        siteMonitor: https://anas.kohsey.ovh
+    - EasyHangul:
+        href: https://hangul.kohsey.ovh
+        description: Learn the Korean alphabet
+        icon: mdi-translate
+        siteMonitor: https://hangul.kohsey.ovh
+    - Storybook:
+        href: https://storybook.hangul.kohsey.ovh
+        description: EasyHangul components
+        icon: storybook.png
+        siteMonitor: https://storybook.hangul.kohsey.ovh
+
+- Tools:
+    - IT-Tools:
+        href: https://it-tools.kohsey.ovh
+        description: Handy tools for developers
+        icon: it-tools.png
+        siteMonitor: https://it-tools.kohsey.ovh
+    - Excalidraw:
+        href: https://excalidraw.kohsey.ovh
+        description: Whiteboard for diagrams
+        icon: excalidraw.png
+        siteMonitor: https://excalidraw.kohsey.ovh
+    - PrivateBin:
+        href: https://privatebin.kohsey.ovh
+        description: Encrypted pastebin
+        icon: privatebin.png
+        siteMonitor: https://privatebin.kohsey.ovh
+    - Planka:
+        href: https://planka.kohsey.ovh
+        description: Kanban boards
+        icon: planka.png
+        siteMonitor: https://planka.kohsey.ovh
+    - BentoPDF:
+        href: https://bentopdf.kohsey.ovh
+        description: PDF toolkit
+        icon: mdi-file-pdf-box
+        siteMonitor: https://bentopdf.kohsey.ovh
+    - VERT:
+        href: https://vert.kohsey.ovh
+        description: File converter
+        icon: mdi-swap-horizontal-bold
+        siteMonitor: https://vert.kohsey.ovh
+
+- Media:
+    - Jellyfin:
+        href: https://jellyfin.kohsey.ovh
+        description: Media server
+        icon: jellyfin.png
+        siteMonitor: https://jellyfin.kohsey.ovh

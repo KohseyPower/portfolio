@@ -12,6 +12,7 @@ The services in `docker-compose.yml` are exposed through the VPS reverse proxy, 
 | IT-Tools | `it-tools.kohsey.ovh` | `8085` |
 | Excalidraw | `excalidraw.kohsey.ovh` | `8086` |
 | PrivateBin | `privatebin.kohsey.ovh` | `8087` |
+| Homepage | `homepage.kohsey.ovh` | `8088` |
 | Planka | `planka.kohsey.ovh` | `1337` |
 | Beszel | localhost only | `8090` |
 

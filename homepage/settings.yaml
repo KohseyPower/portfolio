@@ -1,0 +1,16 @@
+title: Kohsey's Homelab
+theme: dark
+color: slate
+headerStyle: clean
+hideVersion: true
+statusStyle: dot
+layout:
+  Projects:
+    style: row
+    columns: 3
+  Tools:
+    style: row
+    columns: 3
+  Media:
+    style: row
+    columns: 3
