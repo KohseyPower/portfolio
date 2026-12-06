@@ -75,7 +75,18 @@ services:
     ports:
     - "127.0.0.1:8086:80"
 
+  privatebin:
+    image: privatebin/nginx-fpm-alpine:latest
+    container_name: privatebin
+    restart: unless-stopped
+    read_only: true
+    ports:
+    - "127.0.0.1:8087:8080"
+    volumes:
+    - privatebin_data:/srv/data
+
 volumes:
   beszel_data:
   planka_data:
   planka_db_data:
+  privatebin_data:
