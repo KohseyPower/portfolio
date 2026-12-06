@@ -73,6 +73,16 @@ const projects = [
     githubLabel: "Basic Excel in Java GitHub repository",
     isPrivate: false,
   },
+  {
+    name: "Survey with CodeIgniter",
+    accent: ["rgba(45, 212, 191, 0.42)", "rgba(8, 145, 178, 0.18)"],
+    description:
+      "A PHP web app built with CodeIgniter in my first year to organize meetings: create a survey with time slots, then share a link where people indicate their availability.",
+    appHref: "https://github.com/KohseyPower/Survey-with-CodeIgniter",
+    githubHref: "https://github.com/KohseyPower/Survey-with-CodeIgniter",
+    githubLabel: "Survey with CodeIgniter GitHub repository",
+    isPrivate: false,
+  },
 ] as const;
 
 export default function Projects() {
