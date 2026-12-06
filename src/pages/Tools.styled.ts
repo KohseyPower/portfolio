@@ -39,25 +39,9 @@ export const ToolsGrid = styled.ul`
 
 export const ToolCard = styled.li`
   border-radius: 18px;
-
-  &:nth-child(1) {
-    background: linear-gradient(
-      125deg,
-      rgba(99, 196, 184, 0.28),
-      rgba(13, 148, 136, 0.14)
-    );
-  }
-
-  &:nth-child(2) {
-    background: linear-gradient(
-      125deg,
-      rgba(255, 184, 108, 0.3),
-      rgba(249, 115, 22, 0.14)
-    );
-  }
 `;
 
-export const ToolLink = styled.a`
+export const ToolLink = styled.a<{ $accent: readonly [string, string] }>`
   position: relative;
   display: flex;
   flex-direction: column;
@@ -71,8 +55,8 @@ export const ToolLink = styled.a`
   border: 1px solid rgba(255, 255, 255, 0.52);
   background: linear-gradient(
     125deg,
-    rgba(255, 255, 255, 0.3),
-    rgba(255, 255, 255, 0.1)
+    ${({ $accent }) => $accent[0]},
+    ${({ $accent }) => $accent[1]}
   );
   transition:
     transform 0.2s ease,
