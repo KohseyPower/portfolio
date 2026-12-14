@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "tools": "Tools"
+  },
+  "theme": {
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "home": {
+    "title": "Hi 👋, I'm Kohsey DUFOUR",
+    "intro": "I'm currently a student at Télécom SudParis and working in parallel as a Software Engineer at EKILOG.",
+    "about": "I'm deeply interested in software design and architecture, not only in computing, but as a broader way of thinking about systems and how things are built. More generally, I'm passionate about the entire value creation chain: from understanding needs and shaping ideas, to developing the product, and setting up efficient production and CI processes.",
+    "connect": "Connect with me",
+    "mail": "Mail",
+    "x": "X (ex. Twitter)",
+    "skillsTitle": "Languages and Tools",
+    "skills": {
+      "htmlCss": "The foundation of everything I build for the web: semantic markup, responsive layouts and polished interfaces like this one.",
+      "jsTs": "Over 2 years of professional experience. My main languages for front-end development, but they go much further: back-ends, scripting and tooling.",
+      "python": "Used both academically and in my personal projects, for back-ends, scripting and automation.",
+      "react": "Over 2 years of professional experience building interfaces with React, my go-to library, including for this portfolio.",
+      "django": "Used to build complete web applications such as Excellent, my Excel validator.",
+      "spfx": "I have been working with the SharePoint Framework for over 2 years at EKILOG, building web parts and extensions for Microsoft 365.",
+      "csharp": "1 year of professional experience at JAULIN, migrating legacy Microsoft Access applications to web business applications, including deployment on IIS.",
+      "java": "The language I learned object-oriented programming with. I have solid academic knowledge of it, including a spreadsheet app built in my second year.",
+      "git": "I know Git inside out, and I contribute to Learn Git Branching, an open source tool that helps beginners understand Git.",
+      "docker": "I containerize my projects to get reproducible environments and simple deployments.",
+      "linux": "Comfortable in the terminal, I manage my own VPS where my projects are hosted.",
+      "powershell": "I use it professionally every day on Windows to automate tasks and repetitive workflows.",
+      "vscode": "My editor of choice, tuned with extensions for every language I work with.",
+      "claudeCode": "Comfortable with the Claude CLI and desktop app, including advanced workflows with git worktrees. I have also built a basic weather API MCP server to understand how the protocol works."
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "description": "A selection of projects I've built.",
+    "githubLabel": "{name} GitHub repository",
+    "items": {
+      "sort": "A sorting visualizer playground to compare algorithm behavior in real time.",
+      "excelValidator": "Excellent is a django application that allow users to verify complex patterns in their Excel files.",
+      "budgetTracker": "A budgeting app to track incomes, expenses, and trends with a dashboard.",
+      "connect4": "A terminal Connect 4 game in C, built during my freshman year in 2021, two weeks after learning C, before ChatGPT existed, back in the old days of programming haha.",
+      "memoryPairs": "A memory card-matching game in C with a graphical interface, menus and a timer, built during my freshman year as a tutored project (SAE 1.1), using my university's graphics library.",
+      "maze": "A playable maze randomly generated in JavaScript, a side project I built outside of school to put graph theory and the depth-first search algorithm into practice.",
+      "basicExcelJava": "A spreadsheet application in Java, built as a team project in my second year. It is where I learned object-oriented programming.",
+      "surveyCodeIgniter": "A PHP web app built with CodeIgniter in my first year to organize meetings: create a survey with time slots, then share a link where people indicate their availability."
+    }
+  },
+  "tools": {
+    "title": "Tools",
+    "status": "Homelab status",
+    "description": "A selection of useful tools I use and I self host.",
+    "items": {
+      "itTools": "Handy online tools for developers: JSON, Base64, JWT, hashes, UUIDs and more.",
+      "bentoPdf": "A tool for PDF conversion.",
+      "vert": "A file conversion tool.",
+      "planka": "A Kanban board for project management.",
+      "excalidraw": "A hand-drawn style whiteboard for sketching diagrams and architectures.",
+      "privateBin": "An encrypted pastebin: pastes are encrypted in the browser, so the server never sees their content."
+    }
+  },
+  "notFound": {
+    "message": "This page doesn't exist.",
+    "home": "Go back home"
+  }
+}

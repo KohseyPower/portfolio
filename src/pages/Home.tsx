@@ -1,3 +1,4 @@
+import { useI18n } from "../i18n/context";
 import * as Styled from "./Home.styled";
 import html5 from "../assets/skills/html5.svg";
 import css3 from "../assets/skills/css3.svg";
@@ -18,108 +19,86 @@ import claude from "../assets/skills/claude.svg";
 
 const skills = [
   {
+    id: "htmlCss",
     name: "HTML & CSS",
     logos: [html5, css3],
-    description:
-      "The foundation of everything I build for the web: semantic markup, responsive layouts and polished interfaces like this one.",
   },
   {
+    id: "jsTs",
     name: "JavaScript & TypeScript",
     logos: [javascript, typescript],
-    description:
-      "Over 2 years of professional experience. My main languages for front-end development, but they go much further: back-ends, scripting and tooling.",
   },
   {
+    id: "python",
     name: "Python",
     logos: [python],
-    description:
-      "Used both academically and in my personal projects, for back-ends, scripting and automation.",
   },
   {
+    id: "react",
     name: "React",
     logos: [react],
-    description:
-      "Over 2 years of professional experience building interfaces with React, my go-to library, including for this portfolio.",
   },
   {
+    id: "django",
     name: "Django",
     logos: [django],
-    description:
-      "Used to build complete web applications such as Excellent, my Excel validator.",
   },
   {
+    id: "spfx",
     name: "SPFx",
     logos: [sharepoint],
-    description:
-      "I have been working with the SharePoint Framework for over 2 years at EKILOG, building web parts and extensions for Microsoft 365.",
   },
   {
+    id: "csharp",
     name: "C#",
     logos: [csharp],
-    description:
-      "1 year of professional experience at JAULIN, migrating legacy Microsoft Access applications to web business applications, including deployment on IIS.",
   },
   {
+    id: "java",
     name: "Java",
     logos: [java],
-    description:
-      "The language I learned object-oriented programming with. I have solid academic knowledge of it, including a spreadsheet app built in my second year.",
   },
   {
+    id: "git",
     name: "Git",
     logos: [git],
-    description:
-      "I know Git inside out, and I contribute to Learn Git Branching, an open source tool that helps beginners understand Git.",
   },
   {
+    id: "docker",
     name: "Docker",
     logos: [docker],
-    description:
-      "I containerize my projects to get reproducible environments and simple deployments.",
   },
   {
+    id: "linux",
     name: "Linux",
     logos: [linux],
-    description:
-      "Comfortable in the terminal, I manage my own VPS where my projects are hosted.",
   },
   {
+    id: "powershell",
     name: "PowerShell",
     logos: [powershell],
-    description:
-      "I use it professionally every day on Windows to automate tasks and repetitive workflows.",
   },
   {
+    id: "vscode",
     name: "Visual Studio Code",
     logos: [vscode],
-    description:
-      "My editor of choice, tuned with extensions for every language I work with.",
   },
   {
+    id: "claudeCode",
     name: "Claude Code",
     logos: [claude],
-    description:
-      "Comfortable with the Claude CLI and desktop app, including advanced workflows with git worktrees. I have also built a basic weather API MCP server to understand how the protocol works.",
   },
 ] as const;
 
 export default function Home() {
+  const { t } = useI18n();
+
   return (
     <Styled.Section>
-      <Styled.Title>Hi 👋, I'm Kohsey DUFOUR</Styled.Title>
-      <Styled.IntroText>
-        I'm currently a student at Télécom SudParis and working in parallel as a
-        Software Engineer at EKILOG.
-      </Styled.IntroText>
-      <Styled.Paragraph>
-        I'm deeply interested in software design and architecture, not only in
-        computing, but as a broader way of thinking about systems and how things
-        are built. More generally, I'm passionate about the entire value
-        creation chain: from understanding needs and shaping ideas, to
-        developing the product, and setting up efficient production and CI
-        processes.
-      </Styled.Paragraph>
-      <Styled.Subtitle>Connect with me</Styled.Subtitle>
+      <Styled.Title>{t.home.title}</Styled.Title>
+      <Styled.IntroText>{t.home.intro}</Styled.IntroText>
+      <Styled.Paragraph>{t.home.about}</Styled.Paragraph>
+      <Styled.Subtitle>{t.home.connect}</Styled.Subtitle>
       <Styled.SocialLinks>
         <Styled.ContactLink href="mailto:kohsey.dufour@gmail.com">
           <svg
@@ -132,7 +111,7 @@ export default function Home() {
           >
             <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4.5-8 5-8-5V6l8 5 8-5v2.5z" />
           </svg>
-          Mail
+          {t.home.mail}
         </Styled.ContactLink>
         <Styled.ContactLink
           href="https://www.linkedin.com/in/kohsey-dufour/"
@@ -183,13 +162,13 @@ export default function Home() {
           >
             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
           </svg>
-          X (ex. Twitter)
+          {t.home.x}
         </Styled.ContactLink>
       </Styled.SocialLinks>
-      <Styled.Subtitle>Languages and Tools</Styled.Subtitle>
+      <Styled.Subtitle>{t.home.skillsTitle}</Styled.Subtitle>
       <Styled.SkillsGrid>
         {skills.map((skill) => (
-          <Styled.SkillCard key={skill.name}>
+          <Styled.SkillCard key={skill.id}>
             <Styled.SkillLogo>
               {skill.logos.map((logo) => (
                 <img key={logo} src={logo} alt="" loading="lazy" />
@@ -198,7 +177,7 @@ export default function Home() {
             <Styled.SkillBody>
               <Styled.SkillName>{skill.name}</Styled.SkillName>
               <Styled.SkillDescription>
-                {skill.description}
+                {t.home.skills[skill.id]}
               </Styled.SkillDescription>
             </Styled.SkillBody>
           </Styled.SkillCard>

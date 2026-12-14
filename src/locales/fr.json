@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "projects": "Projets",
+    "tools": "Outils"
+  },
+  "theme": {
+    "switchToLight": "Passer en mode clair",
+    "switchToDark": "Passer en mode sombre"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "home": {
+    "title": "Salut 👋, je suis Kohsey DUFOUR",
+    "intro": "Je fais actuellement mes études à Télécom SudParis et je travaille en parallèle comme Software Engineer chez EKILOG.",
+    "about": "La conception et l'architecture logicielles m'intéressent profondément, pas seulement en informatique, mais comme une manière plus large de penser les systèmes et la façon dont les choses sont construites. Plus généralement, ce qui me passionne, c'est toute la chaîne de création de valeur : de la compréhension des besoins et la mise en forme des idées au développement du produit, jusqu'à la mise en place de processus de production et de CI efficaces.",
+    "connect": "Me contacter",
+    "mail": "E-mail",
+    "x": "X (ex-Twitter)",
+    "skillsTitle": "Langages et outils",
+    "skills": {
+      "htmlCss": "La base de tout ce que je construis pour le web : un balisage sémantique, des mises en page responsives et des interfaces soignées comme celle-ci.",
+      "jsTs": "Plus de 2 ans d'expérience professionnelle. Mes langages principaux pour le front-end, mais ils vont bien plus loin : back-ends, scripts et outillage.",
+      "python": "Utilisé à la fois dans mes études et dans mes projets personnels, pour des back-ends, des scripts et de l'automatisation.",
+      "react": "Plus de 2 ans d'expérience professionnelle à construire des interfaces avec React, ma bibliothèque de prédilection, y compris pour ce portfolio.",
+      "django": "Utilisé pour construire des applications web complètes, comme Excellent, mon validateur de fichiers Excel.",
+      "spfx": "Je travaille avec le SharePoint Framework depuis plus de 2 ans chez EKILOG, où je développe des web parts et des extensions pour Microsoft 365.",
+      "csharp": "1 an d'expérience professionnelle chez JAULIN, à migrer des applications Microsoft Access historiques vers des applications métier web, déploiement sur IIS compris.",
+      "java": "Le langage avec lequel j'ai appris la programmation orientée objet. J'en ai de solides connaissances académiques, notamment grâce à un tableur développé en deuxième année.",
+      "git": "Je connais Git sur le bout des doigts, et je contribue à Learn Git Branching, un outil open source qui aide les débutants à comprendre Git.",
+      "docker": "Je conteneurise mes projets pour obtenir des environnements reproductibles et des déploiements simples.",
+      "linux": "À l'aise dans le terminal, je gère mon propre VPS, sur lequel mes projets sont hébergés.",
+      "powershell": "Je l'utilise tous les jours au travail sous Windows pour automatiser des tâches et des processus répétitifs.",
+      "vscode": "Mon éditeur de prédilection, configuré avec des extensions pour chaque langage que j'utilise.",
+      "claudeCode": "À l'aise avec la CLI et l'application de bureau de Claude, y compris pour des workflows avancés avec les git worktrees. J'ai aussi développé un serveur MCP basique pour une API météo, afin de comprendre le fonctionnement du protocole."
+    }
+  },
+  "projects": {
+    "title": "Mes projets",
+    "description": "Une sélection de projets que j'ai réalisés.",
+    "githubLabel": "Dépôt GitHub de {name}",
+    "items": {
+      "sort": "Un terrain de jeu pour visualiser les algorithmes de tri et comparer leur comportement en temps réel.",
+      "excelValidator": "Excellent est une application Django qui permet de vérifier des motifs complexes dans des fichiers Excel.",
+      "budgetTracker": "Une application de budget pour suivre ses revenus, ses dépenses et leur évolution grâce à un tableau de bord.",
+      "connect4": "Un Puissance 4 en C dans le terminal, réalisé en première année en 2021, deux semaines après avoir appris le C, avant que ChatGPT n'existe, à la bonne vieille époque de la programmation haha.",
+      "memoryPairs": "Un jeu de paires en C avec une interface graphique, des menus et un chronomètre, réalisé en première année dans le cadre d'un projet tutoré (SAE 1.1), avec la bibliothèque graphique de mon université.",
+      "maze": "Un labyrinthe jouable généré aléatoirement en JavaScript, un projet personnel réalisé en dehors des cours pour mettre en pratique la théorie des graphes et l'algorithme de parcours en profondeur.",
+      "basicExcelJava": "Un tableur en Java, réalisé en équipe en deuxième année. C'est avec ce projet que j'ai appris la programmation orientée objet.",
+      "surveyCodeIgniter": "Une application web PHP réalisée avec CodeIgniter en première année pour organiser des réunions : on crée un sondage avec des créneaux, puis on partage un lien où chacun indique ses disponibilités."
+    }
+  },
+  "tools": {
+    "title": "Outils",
+    "status": "État du homelab",
+    "description": "Une sélection d'outils utiles que j'utilise et que j'auto-héberge.",
+    "items": {
+      "itTools": "Des outils en ligne pratiques pour les développeurs : JSON, Base64, JWT, hashes, UUID et plus encore.",
+      "bentoPdf": "Un outil de conversion de PDF.",
+      "vert": "Un outil de conversion de fichiers.",
+      "planka": "Un tableau Kanban pour la gestion de projet.",
+      "excalidraw": "Un tableau blanc au style dessiné à la main, pour esquisser des diagrammes et des architectures.",
+      "privateBin": "Un pastebin chiffré : les textes sont chiffrés dans le navigateur, donc le serveur n'en voit jamais le contenu."
+    }
+  },
+  "notFound": {
+    "message": "Cette page n'existe pas.",
+    "home": "Retour à l'accueil"
+  }
+}

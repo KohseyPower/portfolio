@@ -35,6 +35,7 @@ export const NavActions = styled.div`
   grid-column: 3;
   justify-self: end;
   display: flex;
+  gap: 8px;
 `;
 
 export const NavItem = styled(NavLink)`
