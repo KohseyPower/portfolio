@@ -17,7 +17,7 @@ export const Section = styled.section`
   -webkit-backdrop-filter: blur(18px) saturate(145%);
   text-align: left;
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     border-color: rgba(255, 255, 255, 0.22);
     background: linear-gradient(
       130deg,
@@ -69,7 +69,7 @@ export const HomeLink = styled.a`
     color: #0a7fb5;
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     border-color: rgba(255, 255, 255, 0.14);
     background: linear-gradient(
       120deg,

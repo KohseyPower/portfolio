@@ -51,7 +51,7 @@ export const StatusLink = styled.a`
     box-shadow: 0 16px 24px -22px rgba(15, 23, 42, 0.9);
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     color: #86d8ff;
     border-color: rgba(255, 255, 255, 0.14);
     background: linear-gradient(
@@ -118,7 +118,7 @@ export const ToolLink = styled.a<{ $accent: readonly [string, string] }>`
     border-color: rgba(255, 255, 255, 0.76);
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     border-color: rgba(255, 255, 255, 0.24);
   }
 `;

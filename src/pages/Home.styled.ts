@@ -55,7 +55,7 @@ export const ContactLink = styled.a`
     color: #0a7fb5;
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     color: #86d8ff;
 
     &:hover {
@@ -89,7 +89,7 @@ export const SocialLinks = styled.div`
       box-shadow: 0 16px 24px -22px rgba(15, 23, 42, 0.9);
     }
 
-    @media (prefers-color-scheme: dark) {
+    :root[data-theme="dark"] & {
       border-color: rgba(255, 255, 255, 0.14);
       background: linear-gradient(
         120deg,
@@ -132,7 +132,7 @@ export const SkillCard = styled.li`
     border-color: rgba(255, 255, 255, 0.76);
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     border-color: rgba(255, 255, 255, 0.18);
     background: linear-gradient(
       125deg,
@@ -167,7 +167,7 @@ export const SkillLogo = styled.div`
     object-fit: contain;
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     border-color: rgba(255, 255, 255, 0.2);
     background: rgba(255, 255, 255, 0.86);
   }
