@@ -74,7 +74,7 @@ export const ProjectLink = styled.a<{ $accent: readonly [string, string] }>`
     border-color: rgba(255, 255, 255, 0.76);
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     border-color: rgba(255, 255, 255, 0.24);
 
     &::after {
@@ -145,7 +145,7 @@ export const GithubButton = styled.a`
     border-color: rgba(255, 255, 255, 0.74);
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     border-color: rgba(255, 255, 255, 0.24);
     background: linear-gradient(
       125deg,

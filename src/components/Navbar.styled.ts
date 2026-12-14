@@ -15,13 +15,26 @@ export const Nav = styled.nav`
   box-shadow: 0 20px 40px -30px rgba(16, 29, 46, 0.8);
   backdrop-filter: blur(14px) saturate(140%);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
+
+  /* Empty left column mirrors the actions column so the links stay centered. */
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
 `;
 
 export const NavList = styled.div`
+  grid-column: 2;
   display: flex;
   justify-content: center;
   gap: 10px;
   flex-wrap: wrap;
+`;
+
+export const NavActions = styled.div`
+  grid-column: 3;
+  justify-self: end;
+  display: flex;
 `;
 
 export const NavItem = styled(NavLink)`
@@ -52,7 +65,7 @@ export const NavItem = styled(NavLink)`
     );
   }
 
-  @media (prefers-color-scheme: dark) {
+  :root[data-theme="dark"] & {
     &:hover {
       background: rgba(255, 255, 255, 0.08);
     }
