@@ -42,7 +42,7 @@
     "githubLabel": "{name} GitHub repository",
     "items": {
       "sort": "A sorting visualizer playground to compare algorithm behavior in real time.",
-      "excelValidator": "Excellent is a django application that allow users to verify complex patterns in their Excel files.",
+      "excelValidator": "Excellent is a Django application that allows users to verify complex patterns in their Excel files.",
       "budgetTracker": "A budgeting app to track incomes, expenses, and trends with a dashboard.",
       "connect4": "A terminal Connect 4 game in C, built during my freshman year in 2021, two weeks after learning C, before ChatGPT existed, back in the old days of programming haha.",
       "memoryPairs": "A memory card-matching game in C with a graphical interface, menus and a timer, built during my freshman year as a tutored project (SAE 1.1), using my university's graphics library.",
@@ -54,7 +54,7 @@
   "tools": {
     "title": "Tools",
     "status": "Homelab status",
-    "description": "A selection of useful tools I use and I self host.",
+    "description": "A selection of useful tools I use and self-host.",
     "items": {
       "itTools": "Handy online tools for developers: JSON, Base64, JWT, hashes, UUIDs and more.",
       "bentoPdf": "A tool for PDF conversion.",
