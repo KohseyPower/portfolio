@@ -6,30 +6,32 @@ export const AppShell = styled.div`
   padding: clamp(14px, 2.2vw, 26px);
   overflow: hidden;
 
+  /* Colored light behind the glass. Fixed to the viewport, so the glass
+     surfaces slide over it while scrolling. */
   &::before,
   &::after {
     content: "";
-    position: absolute;
+    position: fixed;
     border-radius: 50%;
-    filter: blur(60px);
+    filter: blur(70px);
     pointer-events: none;
     z-index: 0;
   }
 
   &::before {
-    width: 280px;
-    height: 280px;
-    top: -120px;
-    left: -80px;
-    background: rgba(0, 156, 166, 0.22);
+    width: 420px;
+    height: 420px;
+    top: -140px;
+    left: -110px;
+    background: rgba(0, 156, 166, 0.3);
   }
 
   &::after {
-    width: 340px;
-    height: 340px;
-    right: -140px;
-    bottom: -160px;
-    background: rgba(255, 146, 66, 0.2);
+    width: 480px;
+    height: 480px;
+    right: -170px;
+    bottom: -190px;
+    background: rgba(255, 146, 66, 0.28);
   }
 `;
 

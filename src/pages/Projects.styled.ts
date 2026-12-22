@@ -1,19 +1,12 @@
 import styled from "styled-components";
+import { glassCard, glassControl, glassSurface } from "../styles/liquidGlass";
 
 export const Section = styled.section`
   width: min(920px, 100%);
   margin: 18px auto 0;
   padding: clamp(20px, 4vw, 44px);
-  border-radius: 28px;
-  border: 1px solid rgba(255, 255, 255, 0.38);
-  background: linear-gradient(
-    120deg,
-    rgba(255, 255, 255, 0.29),
-    rgba(255, 255, 255, 0.11)
-  );
-  box-shadow: 0 26px 40px -34px rgba(17, 24, 39, 0.92);
-  backdrop-filter: blur(18px) saturate(150%);
-  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  border-radius: 32px;
+  ${glassSurface}
   text-align: left;
 `;
 
@@ -45,42 +38,15 @@ export const ProjectLink = styled.a<{ $accent: readonly [string, string] }>`
   height: 100%;
   min-height: 200px;
   padding: 18px;
-  border-radius: 18px;
+  border-radius: 24px;
   text-decoration: none;
   color: var(--text-h);
-  border: 1px solid rgba(255, 255, 255, 0.52);
   background: linear-gradient(
-    125deg,
+    135deg,
     ${({ $accent }) => $accent[0]},
     ${({ $accent }) => $accent[1]}
   );
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease,
-    border-color 0.2s ease;
-
-  &::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    border: 1px solid rgba(255, 255, 255, 0.26);
-    pointer-events: none;
-  }
-
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 18px 30px -26px rgba(15, 23, 42, 0.85);
-    border-color: rgba(255, 255, 255, 0.76);
-  }
-
-  :root[data-theme="dark"] & {
-    border-color: rgba(255, 255, 255, 0.24);
-
-    &::after {
-      border-color: rgba(255, 255, 255, 0.12);
-    }
-  }
+  ${glassCard}
 `;
 
 export const ProjectMainLink = styled.a`
@@ -116,7 +82,7 @@ export const ProjectTop = styled.div`
 
 export const ProjectCard = styled.li`
   display: flex;
-  border-radius: 18px;
+  border-radius: 24px;
 `;
 
 export const GithubButton = styled.a`
@@ -125,34 +91,13 @@ export const GithubButton = styled.a`
   justify-content: center;
   width: 34px;
   height: 34px;
-  border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  background: linear-gradient(
-    125deg,
-    rgba(255, 255, 255, 0.42),
-    rgba(255, 255, 255, 0.14)
-  );
   color: var(--text-h);
   text-decoration: none;
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease,
-    border-color 0.2s ease;
-
-  &:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 14px 22px -20px rgba(15, 23, 42, 0.9);
-    border-color: rgba(255, 255, 255, 0.74);
-  }
-
-  :root[data-theme="dark"] & {
-    border-color: rgba(255, 255, 255, 0.24);
-    background: linear-gradient(
-      125deg,
-      rgba(255, 255, 255, 0.12),
-      rgba(255, 255, 255, 0.06)
-    );
-  }
+  ${glassControl}
+  /* Sits on a card: no need to frost again, and it keeps the private-repo
+     tooltip out of a new containing block. */
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 `;
 
 export const DisabledGithubButtonWraper = styled.div`

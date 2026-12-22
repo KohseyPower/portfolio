@@ -1,19 +1,12 @@
 import styled from "styled-components";
+import { glassCard, glassControl, glassSurface } from "../styles/liquidGlass";
 
 export const Section = styled.section`
   width: min(920px, 100%);
   margin: 18px auto 0;
   padding: clamp(20px, 4vw, 44px);
-  border-radius: 28px;
-  border: 1px solid rgba(255, 255, 255, 0.38);
-  background: linear-gradient(
-    120deg,
-    rgba(255, 255, 255, 0.29),
-    rgba(255, 255, 255, 0.11)
-  );
-  box-shadow: 0 26px 40px -34px rgba(17, 24, 39, 0.92);
-  backdrop-filter: blur(18px) saturate(150%);
-  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  border-radius: 32px;
+  ${glassSurface}
   text-align: left;
 `;
 
@@ -71,32 +64,8 @@ export const SocialLinks = styled.div`
   flex-wrap: wrap;
 
   ${ContactLink} {
-    padding: 9px 13px;
-    border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.38);
-    background: linear-gradient(
-      120deg,
-      rgba(255, 255, 255, 0.34),
-      rgba(255, 255, 255, 0.12)
-    );
-    transition:
-      transform 0.2s ease,
-      box-shadow 0.2s ease,
-      color 0.2s ease;
-
-    &:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 16px 24px -22px rgba(15, 23, 42, 0.9);
-    }
-
-    :root[data-theme="dark"] & {
-      border-color: rgba(255, 255, 255, 0.14);
-      background: linear-gradient(
-        120deg,
-        rgba(255, 255, 255, 0.09),
-        rgba(255, 255, 255, 0.04)
-      );
-    }
+    padding: 9px 16px;
+    ${glassControl}
   }
 `;
 
@@ -114,35 +83,20 @@ export const SkillCard = styled.li`
   align-items: flex-start;
   gap: 14px;
   padding: 16px;
-  border-radius: 18px;
-  border: 1px solid rgba(255, 255, 255, 0.52);
+  border-radius: 22px;
   background: linear-gradient(
-    125deg,
-    rgba(255, 255, 255, 0.34),
-    rgba(255, 255, 255, 0.1)
+    135deg,
+    rgba(255, 255, 255, 0.3),
+    rgba(255, 255, 255, 0.08)
   );
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease,
-    border-color 0.2s ease;
-
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 18px 30px -26px rgba(15, 23, 42, 0.85);
-    border-color: rgba(255, 255, 255, 0.76);
-  }
+  ${glassCard}
 
   :root[data-theme="dark"] & {
-    border-color: rgba(255, 255, 255, 0.18);
     background: linear-gradient(
-      125deg,
-      rgba(255, 255, 255, 0.09),
-      rgba(255, 255, 255, 0.03)
+      135deg,
+      rgba(255, 255, 255, 0.08),
+      rgba(255, 255, 255, 0.02)
     );
-
-    &:hover {
-      border-color: rgba(255, 255, 255, 0.36);
-    }
   }
 `;
 
@@ -156,10 +110,13 @@ export const SkillLogo = styled.div`
   width: 48px;
   min-height: 48px;
   padding: 10px 0;
-  border-radius: 14px;
+  border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.6);
   background: rgba(255, 255, 255, 0.78);
-  box-shadow: 0 10px 18px -16px rgba(15, 23, 42, 0.9);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    inset 0 -2px 4px rgba(15, 23, 42, 0.06),
+    0 10px 18px -16px rgba(15, 23, 42, 0.9);
 
   img {
     width: 28px;
