@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kohsey</title>
     <script>
-      // Apply the theme before first paint to avoid a flash of the wrong one.
+      // Apply the theme and language before first paint to avoid a flash of the wrong ones.
       (function () {
         var theme;
         try {
@@ -18,6 +18,15 @@
             : "light";
         }
         document.documentElement.dataset.theme = theme;
+
+        var language;
+        try {
+          language = localStorage.getItem("language");
+        } catch (e) {}
+        if (language !== "en" && language !== "fr") {
+          language = /^fr\b/i.test(navigator.language || "") ? "fr" : "en";
+        }
+        document.documentElement.lang = language;
       })();
     </script>
   </head>

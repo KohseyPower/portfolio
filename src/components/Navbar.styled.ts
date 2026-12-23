@@ -21,6 +21,11 @@ export const Nav = styled.nav`
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 10px;
+
+  /* On phones, the actions move to their own row below the links. */
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
 `;
 
 export const NavList = styled.div`
@@ -29,12 +34,23 @@ export const NavList = styled.div`
   justify-content: center;
   gap: 10px;
   flex-wrap: wrap;
+
+  @media (max-width: 640px) {
+    grid-column: 1;
+    gap: 4px;
+  }
 `;
 
 export const NavActions = styled.div`
   grid-column: 3;
   justify-self: end;
   display: flex;
+  gap: 8px;
+
+  @media (max-width: 640px) {
+    grid-column: 1;
+    justify-self: center;
+  }
 `;
 
 export const NavItem = styled(NavLink)`
@@ -49,6 +65,10 @@ export const NavItem = styled(NavLink)`
     background-color 0.2s ease,
     color 0.2s ease,
     box-shadow 0.2s ease;
+
+  @media (max-width: 640px) {
+    padding: 10px 12px;
+  }
 
   &:hover {
     transform: translateY(-1px);

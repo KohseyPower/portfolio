@@ -1,4 +1,5 @@
 import { useTheme } from "../hooks/useTheme";
+import { useI18n } from "../i18n/context";
 import * as Styled from "./ThemeToggle.styled";
 
 function SunIcon() {
@@ -20,8 +21,8 @@ function MoonIcon() {
 
 export default function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();
-  const label =
-    theme === "dark" ? "Switch to light mode" : "Switch to dark mode";
+  const { t } = useI18n();
+  const label = theme === "dark" ? t.theme.switchToLight : t.theme.switchToDark;
 
   return (
     <Styled.ToggleButton
